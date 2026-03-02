@@ -51,11 +51,9 @@ npm install dotenv
 Required variables:
 
 ```
-
 AZURE_OPENAI_ENDPOINT=<your-azure-openai-endpoint>
 AZURE_OPENAI_KEY=<your-azure-openai-key>
 AZURE_OPENAI_EMBEDDING_DEPLOYMENT=text-embedding-ada-002
-
 
 AZURE_SEARCH_ENDPOINT=<your-azure-search-endpoint>
 AZURE_SEARCH_KEY=<your-azure-search-admin-key>
