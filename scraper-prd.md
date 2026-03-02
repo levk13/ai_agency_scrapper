@@ -345,3 +345,5 @@ Expected output:
 3. Running `npx ts-node scripts/verify.ts` returns relevant results for all 5 test questions
 4. The verification scores for top results are above 0.80
 5. Total runtime is under 10 minutes
+
+end.
