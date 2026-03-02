@@ -1,0 +1,40 @@
+export const URLS: string[] = [
+  // Core Documentation (docs.stripe.com)
+  "https://docs.stripe.com/payments",
+  "https://docs.stripe.com/payments/accept-a-payment",
+  "https://docs.stripe.com/payments/payment-methods",
+  "https://docs.stripe.com/payments/payment-intents",
+  "https://docs.stripe.com/payments/checkout",
+  "https://docs.stripe.com/billing",
+  "https://docs.stripe.com/billing/subscriptions/overview",
+  "https://docs.stripe.com/billing/invoices/overview",
+  "https://docs.stripe.com/billing/customer-portal",
+  "https://docs.stripe.com/invoicing",
+  "https://docs.stripe.com/refunds",
+  "https://docs.stripe.com/disputes",
+  "https://docs.stripe.com/disputes/responding",
+  "https://docs.stripe.com/connect",
+  "https://docs.stripe.com/connect/accounts",
+  "https://docs.stripe.com/connect/payouts",
+  "https://docs.stripe.com/security",
+  "https://docs.stripe.com/security/guide",
+  "https://docs.stripe.com/radar",
+  "https://docs.stripe.com/radar/rules",
+  "https://docs.stripe.com/terminal",
+  "https://docs.stripe.com/tax",
+  "https://docs.stripe.com/identity",
+  "https://docs.stripe.com/financial-connections",
+
+  // Pricing Page
+  "https://stripe.com/pricing",
+
+  // Support Articles (support.stripe.com)
+  "https://support.stripe.com/questions/how-to-find-the-api-keys",
+  "https://support.stripe.com/questions/how-do-i-create-a-refund",
+  "https://support.stripe.com/questions/what-is-stripe",
+  "https://support.stripe.com/topics/getting-started",
+  "https://support.stripe.com/topics/payments",
+  "https://support.stripe.com/topics/payouts",
+  "https://support.stripe.com/topics/account-management",
+  "https://support.stripe.com/topics/disputes-and-fraud",
+];
